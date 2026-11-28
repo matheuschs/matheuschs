@@ -76,35 +76,6 @@ I'm currently learning **backend development, automation, and small-scale softwa
 
 ---
 
-## 🚀 Projects I'm Planning
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>💰 Financial Management System</h3>
-      <p>A system to organize income, expenses, and financial records.</p>
-      <p><strong>Focus:</strong> Backend, databases, and financial data.</p>
-      <p><sub>🔜 Planned</sub></p>
-    </td>
-    <td width="50%">
-      <h3>🍽️ Restaurant Management System</h3>
-      <p>A system designed to help restaurants manage orders and daily operations.</p>
-      <p><strong>Focus:</strong> APIs, order management, and integrations.</p>
-      <p><sub>🔜 Planned</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <h3>📦 Inventory Management System</h3>
-      <p>A system to organize products, track stock, and support business operations.</p>
-      <p><strong>Focus:</strong> Node.js, Express, PostgreSQL, and automation.</p>
-      <p><sub>🔜 Planned</sub></p>
-    </td>
-  </tr>
-</table>
-
----
-
 ## 📫 Contact
 
 <p align="center">
