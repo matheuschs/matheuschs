@@ -4,9 +4,9 @@
 
 **System Developer · Data Analyst · AI Engineering Enthusiast**
 
-<img src="assets/typing.svg" alt="Building systems, exploring data and automating processes" width="620" />
+<img src="typing.svg" alt="Building systems, exploring data and automating processes" width="620" />
 
-<img src="assets/data-analysis.gif" alt="Desenvolvedor analisando dados em uma estação de trabalho cyberpunk animada" width="720" />
+<img src="data-analysis.gif" alt="Desenvolvedor analisando dados em uma estação de trabalho cyberpunk animada" width="720" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-matheuschs-151025?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/matheuschs)
 
