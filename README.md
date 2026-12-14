@@ -99,7 +99,7 @@ Aplicação para organização e acompanhamento de tarefas, com operações de c
 ### 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/matheuschs/matheuschs/output/github-contribution-grid-snake.svg" alt="Animated contribution snake" width="96%" />
+  <img src="https://raw.githubusercontent.com/matheuschs/output/github-contribution-grid-snake.svg" alt="Animated contribution snake" width="96%" />
 </p>
 
 ---
